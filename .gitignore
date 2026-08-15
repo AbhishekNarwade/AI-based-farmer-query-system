@@ -1,0 +1,14 @@
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Python & Node
+__pycache__/
+*.py[cod]
+node_modules/
+venv/
+.venv/
+.env
+
+# Large zip archives
+*.zip
